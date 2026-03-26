@@ -2,7 +2,7 @@ import type { FooterData } from "../types/footer.types";
 
 export const FOOTER_DATA: FooterData = {
   brand: "Undertown.",
-  tagline: "Vestite con lo que sos.",
+  tagline: "Arte sobre piel, con técnica y pasión.",
   cta: {
     label: "Escribinos",
     href: "#escribinos",
@@ -18,12 +18,12 @@ export const FOOTER_DATA: FooterData = {
       ],
     },
     {
-      title: "Colecciones",
+      title: "Tatuadores",
       links: [
-        { label: "Fuerza Skate Co.", href: "#fuerza" },
-        { label: "CAOS Wear", href: "#caos" },
-        { label: "Ritual Denim", href: "#ritual" },
-        { label: "Posta Collective", href: "#posta" },
+        { label: "Lucas Rivera", href: "#fuerza" },
+        { label: "Valentina Soto", href: "#caos" },
+        { label: "Mateo Cruz", href: "#ritual" },
+        { label: "Camila Rojas", href: "#posta" },
       ],
     },
     {
@@ -31,7 +31,7 @@ export const FOOTER_DATA: FooterData = {
       links: [
         { label: "Política de privacidad", href: "#" },
         { label: "Términos y condiciones", href: "#" },
-        { label: "Devoluciones", href: "#" },
+        
         { label: "Preguntas frecuentes", href: "#" },
       ],
     },
@@ -46,7 +46,7 @@ export const FOOTER_DATA: FooterData = {
     { label: "Política de privacidad", href: "#" },
     { label: "Términos y condiciones", href: "#" },
   ],
-  copyright: "© 2025 undertown.® — Todos los derechos reservados.",
+  copyright: "© 2026 undertown.® — Todos los derechos reservados.",
   developer: {
     text: "Desarrollado con",
     name: "UNDEVCODE",

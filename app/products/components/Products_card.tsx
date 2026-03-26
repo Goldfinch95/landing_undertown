@@ -72,7 +72,7 @@ export function ProductCard({ drop, index, isInView }: DropCardProps) {
               tracking-wide
             "
           >
-            Ver drop →
+            Ver
           </span>
         </div>
 

@@ -11,7 +11,7 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
-      <Brands />
+      {/*<Brands />*/}
       <Products />
       <Footer />
     </main>

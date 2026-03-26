@@ -48,7 +48,7 @@ export function Footer() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-end justify-between gap-8">
           <div>
             <p className="text-xs font-medium tracking-[0.2em] uppercase text-neutral-500 mb-3">
-              ¿Querés colaborar?
+              ¿Querés un turno?
             </p>
             <h2 className="text-[clamp(2.5rem,7vw,5.5rem)] font-bold leading-none tracking-tight text-white">
               Hablemos<span className="text-[#f5c518]">.</span>
