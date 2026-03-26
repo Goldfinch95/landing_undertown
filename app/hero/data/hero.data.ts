@@ -14,27 +14,27 @@ export const HERO_DATA: HeroData = {
 export const MARQUEE_IMAGES: MarqueeImage[] = [
   {
     id: 1,
-    src: "/tattos/tatto.jpg",
+    src: "/Tattos/tatto.jpg",
     alt: "Chico con buzo oversized en la calle",
   },
   {
     id: 2,
-    src: "/tattos/tatto_two.jpg",
+    src: "/Tattos/tatto_two.jpg",
     alt: "Outfit callejero femenino",
   },
   {
     id: 3,
-    src: "/tattos/tatto_three.jpg",
+    src: "/Tattos/tatto_three.jpg",
     alt: "Look urbano con campera",
   },
   {
     id: 4,
-    src: "/tattos/tatto_four.jpg",
+    src: "/Tattos/tatto_four.jpg",
     alt: "Detalle de ropa en percha",
   },
   {
     id: 5,
-    src: "/tattos/tatto_five.jpg",
+    src: "/Tattos/tatto_five.jpg",
     alt: "Zapatillas y ropa casual",
   },
   
