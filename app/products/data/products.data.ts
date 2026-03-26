@@ -15,7 +15,7 @@ export const PRODUCTS_DATA: ProductData = {
       tagline: "/ Especialidad: mangas realistas",
       description: "Mangas realistas y coloridas",
       image:
-        "/Tattos/tatto_two.jpg",
+        "/Tattos/Tatto_two.jpg",
       tag: "Mangas",
       href: "#fuerza",
     },
@@ -25,7 +25,7 @@ export const PRODUCTS_DATA: ProductData = {
       tagline: "/ Especialidad: minimalista y floral",
       description: "Diseños minimalistas y florales, creados para reflejar tu estilo único.",
       image:
-        "/Tattos/tatto.jpg",
+        "/Tattos/Tatto.jpg",
       tag: "Minimalista y Floral",
       href: "#caos",
     },
@@ -35,7 +35,7 @@ export const PRODUCTS_DATA: ProductData = {
       tagline: "/ Especialidad: neo-tradicional y colorido",
       description: "Tatuajes neo-tradicionales, vibrantes y llenos de detalle.",
       image:
-        "/Tattos/tatto_four.jpg",
+        "/Tattos/Tatto_four.jpg",
       tag: "Neo Tradicional",
       href: "#ritual",
     },
@@ -45,7 +45,7 @@ export const PRODUCTS_DATA: ProductData = {
       tagline: "/ Especialidad: mandalas y diseños ornamentales",
       description: "Cada tatuaje combina técnica, simetría y estilo personal",
       image:
-        "/Tattos/tatto_five.jpg",
+        "/Tattos/Tatto_five.jpg",
       tag: "Mandalas",
       href: "#posta",
     },
